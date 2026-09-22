@@ -1,0 +1,2 @@
+*.html linguist-vendored
+src/portmap/static/* linguist-vendored
