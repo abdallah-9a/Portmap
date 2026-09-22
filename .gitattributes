@@ -1,2 +1,2 @@
-*.html linguist-vendored
-src/portmap/static/* linguist-vendored
+*.html linguist-vendored=true
+src/portmap/static/* linguist-vendored=true
